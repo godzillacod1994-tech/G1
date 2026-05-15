@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cn3dbteii3gdm"]
+
+[ext_resource type="Script" uid="uid://d1m5cbh6mve36" path="res://Scenes/Level_Sandbox.gd" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1767534716]
+script = ExtResource("1_wtcfe")
